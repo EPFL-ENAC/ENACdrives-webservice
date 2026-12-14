@@ -50,7 +50,7 @@ services:
       - 8000:8000
 
   db:
-    image: mysql
+    image: mysql:8
     restart: unless-stopped
     env_file:
       - .secrets.env
